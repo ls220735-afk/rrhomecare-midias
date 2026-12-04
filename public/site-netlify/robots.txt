@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-
-# Substitua pelo seu domínio oficial antes de publicar
-Sitemap: https://www.rrhomecare.com.br/sitemap.xml
