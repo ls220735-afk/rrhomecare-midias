@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rrhomecare-midias.ls220735.workers.dev/sitemap.xml
