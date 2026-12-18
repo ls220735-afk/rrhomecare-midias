@@ -55,6 +55,36 @@
     <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"87ccc3d42358f9ac2ce0d8e16e736e23"})});</script>
     <script type="module" crossorigin src="/assets/index-BNepTqig.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-DceY5rtD.css">
+  <style id="hero-v2">
+.hv{position:relative;overflow:hidden;background:#0B2545;color:#fff;min-height:calc(100vh - 72px);display:flex;align-items:stretch}
+.hv-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.02)}
+.hv-overlay{position:absolute;inset:0;background:linear-gradient(100deg,rgba(7,26,49,.94) 0%,rgba(11,37,69,.84) 42%,rgba(11,37,69,.45) 72%,rgba(11,37,69,.25) 100%),linear-gradient(0deg,rgba(7,26,49,.9) 0%,rgba(7,26,49,0) 38%)}
+.hv-inner{position:relative;z-index:1;width:100%;max-width:80rem;margin:0 auto;padding:4.5rem 1.25rem 2rem;display:flex;flex-direction:column;justify-content:space-between;gap:3rem}
+.hv-content{max-width:42rem;animation:hvUp .9s ease-out both}
+.hv-pill{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.55rem;padding:.45rem .95rem;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(31,181,168,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:.85rem;font-weight:600;color:#d7f3f0}
+.hv-dot{width:4px;height:4px;border-radius:50%;background:#1FB5A8}.hv-stars{color:#ffd66b}
+.hv-title{margin-top:1.4rem;font-family:var(--font-display),'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(2.4rem,5.4vw,4.4rem);line-height:1.04;letter-spacing:-.025em;color:#fff}
+.hv-accent{display:block;background:linear-gradient(90deg,#1FB5A8,#7fe0d6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hv-slogan{margin-top:1.25rem;font-size:1.05rem;font-style:italic;color:#9fe3dc;letter-spacing:.01em}
+.hv-slogan:before{content:"";display:inline-block;width:2.2rem;height:2px;background:#1FB5A8;vertical-align:middle;margin-right:.75rem}
+.hv-text{margin-top:.9rem;font-size:clamp(1rem,1.4vw,1.15rem);line-height:1.65;color:rgba(226,236,246,.88);max-width:36rem}
+.hv-ctas{margin-top:2.1rem;display:flex;flex-wrap:wrap;gap:.85rem}
+.hv-btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:1rem 1.6rem;border-radius:999px;font-weight:700;font-size:1rem;transition:transform .2s,background .2s,box-shadow .2s;white-space:nowrap}
+.hv-btn-main{background:#1FB5A8;color:#0B2545;box-shadow:0 10px 30px -8px rgba(31,181,168,.65)}
+.hv-btn-main:hover{background:#3fcabd;transform:translateY(-2px)}
+.hv-btn-ghost{border:1.5px solid rgba(255,255,255,.55);color:#fff;background:rgba(255,255,255,.06);backdrop-filter:blur(6px)}
+.hv-btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}
+.hv-phone{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.2rem;font-size:.95rem;color:#cfe0ee;font-variant-numeric:tabular-nums}.hv-phone:hover{color:#fff}
+.hv-ic{width:1rem;height:1rem;flex-shrink:0}.hv-ic5{width:1.25rem;height:1.25rem;flex-shrink:0}.hv-teal{color:#1FB5A8}
+.hv-trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.9rem;animation:hvUp 1.1s .25s ease-out both}
+.hv-card{display:flex;gap:.75rem;align-items:flex-start;padding:1rem 1.1rem;border-radius:1rem;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.hv-card h2{font-size:.9rem;font-weight:700;color:#fff;line-height:1.3}.hv-card p{margin-top:.25rem;font-size:.78rem;line-height:1.5;color:rgba(214,228,240,.8)}
+@keyframes hvUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (max-width:1023px){.hv-trust{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.hv-dot{display:none}.hv-pill{flex-direction:column;align-items:flex-start;gap:.2rem;border-radius:1rem}.hv{min-height:auto}.hv-inner{padding:3rem 1.1rem 1.5rem;gap:2.2rem}.hv-overlay{background:linear-gradient(180deg,rgba(7,26,49,.78) 0%,rgba(11,37,69,.88) 55%,rgba(7,26,49,.96) 100%)}.hv-btn{width:100%}.hv-trust{grid-template-columns:1fr}.hv-card p{display:none}}
+@media (prefers-reduced-motion:reduce){.hv-video{display:none}.hv{background:#0B2545 url(/media/hero-poster.jpg) center/cover}.hv-content,.hv-trust{animation:none}}
+</style>
+    <link rel="preload" as="image" href="/media/hero-poster.jpg" />
   </head>
   <body class="bg-white text-slate-900 antialiased selection:bg-[#1FB5A8]/20 selection:text-[#0B2545]">
     <div id="root"></div>
