@@ -85,6 +85,8 @@
 @media (prefers-reduced-motion:reduce){.hv-video{display:none}.hv{background:#0B2545 url(/media/hero-poster.jpg) center/cover}.hv-content,.hv-trust{animation:none}}
 </style>
     <link rel="preload" as="image" href="/media/hero-poster.jpg" />
+    <script>(function(){function go(){document.querySelectorAll('video.hv-video').forEach(function(v){if(v.dataset.ok)return;v.dataset.ok=1;v.muted=true;v.defaultMuted=true;v.setAttribute('muted','');v.setAttribute('playsinline','');var p=v.play();if(p&&p.catch)p.catch(function(){});});}new MutationObserver(go).observe(document.documentElement,{childList:true,subtree:true});document.addEventListener('DOMContentLoaded',go);})();</script>
+
   </head>
   <body class="bg-white text-slate-900 antialiased selection:bg-[#1FB5A8]/20 selection:text-[#0B2545]">
     <div id="root"></div>
